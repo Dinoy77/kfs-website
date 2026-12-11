@@ -178,3 +178,19 @@
   .hx-slide, .hx-dot, .hx-arrow, .hx-btn { transition: none; }
   .hx-slide.is-active .hx-copy > *, .hx-slide.is-active .hx-visual { animation: none; }
 }
+
+/* Main caption (e.g. "MBA – Industry Integrated") */
+.hx-caption {
+  margin: 0 0 .35em;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: clamp(2rem, 4.2vw, 3.4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+/* Smaller title when a caption is above it */
+.hx-caption + h1,
+.hx-caption + h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+}

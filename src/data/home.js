@@ -54,6 +54,7 @@ export const heroSlides = [
     id: 'mba',
     theme: 'red',
     tags: ['MBA', 'Earn and Learn'],
+    caption: 'MBA – Industry Integrated',
     title: 'Get your MBA while you work',
     highlight: 'Full-time job in Bangalore + MBA degree',
     text: 'Study a 2-year full-time MBA and build your career at the same time.',
@@ -62,12 +63,60 @@ export const heroSlides = [
       { label: 'Call +91 77360 25600', href: 'tel:+917736025600' },
       { label: 'WhatsApp us', href: whatsappLink('Hi, I want to know about the MBA Earn and Learn program') },
     ],
+    note: 'Eligibility: Any degree with 50% marks and a mindset to take challenges.',
     visual: {
       type: 'stats',
       items: [
         { big: '2 yrs', small: 'MBA degree' },
         { big: '2 yrs', small: 'Work experience' },
         { big: '2 yrs', small: 'Salary' },
+      ],
+    },
+  },
+
+  {
+    id: 'mba-pap',
+    theme: 'navy',
+    tags: ['MBA', 'Pay After Placement'],
+    caption: 'MBA – Pay After Placement',
+    title: 'Complete your MBA now. Pay your fees after getting placed.',
+    highlight: '2-Year MBA Programme + Industry Exposure + Career Opportunities',
+    text: 'Pursue a 2-year MBA programme with industry exposure and career-focused training, while reducing the immediate financial burden of tuition fees. Pay your programme fees after securing a job, as per the programme terms and conditions.',
+    points: ['2-year MBA programme', 'Industry-integrated learning and corporate exposure', 'Pay tuition fees after placement'],
+    buttons: [
+      { label: 'View program', href: '/programs/pay-after-placement-program' },
+      { label: 'Apply now', href: '/apply' },
+    ],
+    note: 'Eligibility: Any degree with 50% marks and a mindset to achieve success in the future.',
+    visual: {
+      type: 'stats',
+      items: [
+        { big: '2 yrs', small: 'MBA programme' },
+        { big: '50%', small: 'Marks in any degree' },
+        { big: 'Pay', small: 'Fees after placement' },
+      ],
+    },
+  },
+  {
+    id: 'mca-pap',
+    theme: 'light',
+    tags: ['MCA', 'Pay After Placement'],
+    caption: 'MCA – Pay After Placement',
+    title: 'Build your IT career now. Pay your fees after getting placed.',
+    highlight: 'MCA Degree + Industry-Oriented Training + Career Opportunities',
+    text: 'Build your future in the technology industry with a career-focused MCA programme designed to strengthen your technical knowledge, practical skills and professional capabilities. Pursue your higher education and pay your programme fees after securing a job, as per the programme terms and conditions.',
+    points: ['MCA degree programme', 'Industry-oriented technical training', 'Pay tuition fees after placement'],
+    buttons: [
+      { label: 'View program', href: '/programs/mca-pay-after-placement-program' },
+      { label: 'Apply now', href: '/apply' },
+    ],
+    note: 'Eligibility: Any degree with 50% marks, with Mathematics as one subject at the 12th level.',
+    visual: {
+      type: 'stats',
+      items: [
+        { big: '2 yrs', small: 'MCA degree' },
+        { big: '50%', small: 'Marks in any degree' },
+        { big: 'Pay', small: 'Fees after placement' },
       ],
     },
   },
@@ -138,7 +187,7 @@ export const services = {
 export const contact = {
   kicker: 'Get in touch',
   title: 'Contact us for any query',
-  addressShort: 'Reach Us Business Hub, KJ Square, TC 52/936, Kaimanam PO, Thiruvananthapuram 695040',
+  addressShort: 'Reach Us Business Hub, KJ Square, TC 52/936, Kaimanam PO, Karamana, Thiruvananthapuram 695040',
   formTitle: 'Send us a message',
   // Options in the "Select your option" dropdown
   options: [

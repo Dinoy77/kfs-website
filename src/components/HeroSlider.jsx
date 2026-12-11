@@ -58,6 +58,7 @@ function Slide({ s, active }) {
               <span key={t} className={`hx-tag ${i > 0 ? 'is-alt' : ''}`}>{t}</span>
             ))}
           </div>
+          {s.caption && <p className="hx-caption">{s.caption}</p>}
           <h2 className="hx-title"><NoBreak text={s.title} /></h2>
           <p className="hx-highlight">{s.highlight}</p>
           <p className="hx-text">{s.text}</p>

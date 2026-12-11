@@ -166,6 +166,87 @@ export const programs = [
       ],
     },
   },
+    {
+    slug: 'mca-pay-after-placement-program',
+    top: 'MCA',
+    title: 'Pay After Placement Program',
+    summary: 'Complete your MCA now. Pay your fees after getting placed.',
+    page: {
+      tagline: 'An Employability Enhancement Initiative by Kerala Finishing School, Trivandrum',
+      headline: 'Complete Your MCA Now. Pay Your Fees After Getting Placed.',
+      intro: [
+        'Kerala Finishing School, Trivandrum, introduces the MCA Pay After Placement Program, a special initiative designed to help eligible graduates from Kerala pursue a two-year Master of Computer Applications (MCA) degree without the immediate financial burden of paying the entire tuition fee upfront.',
+        "The program aims to make postgraduate education in computer applications more accessible while enhancing students' technical capabilities, professional skills and employability through industry exposure, practical learning, corporate internships and career development.",
+        'Under this initiative, eligible students can pursue their MCA first and pay the applicable deferred tuition fees after securing employment, subject to the agreed terms and conditions.',
+      ],
+      sections: [
+        {
+          type: 'steps',
+          title: 'How does the program work?',
+          items: [
+            { title: 'First Semester – Full-Time Campus Education', text: 'Students attend regular MCA classes at the designated campus and develop a strong foundation in computer applications, programming, software development, database management, computer networks and other essential technical subjects.' },
+            { title: 'After First Semester – Corporate Internship', text: 'Students are facilitated with opportunities to undertake internships with participating IT companies and organisations, gaining practical exposure to real-world technology environments, software development practices and professional work culture.' },
+            { title: 'Second Year – Industry-Integrated Learning', text: 'Students continue their MCA studies alongside structured industry exposure, technical projects, software development activities, practical assignments and professional skill development, subject to university regulations.' },
+            { title: 'Employment – Pay After Placement', text: 'After successfully completing the program and securing employment, students pay their deferred MCA tuition fees according to the agreed payment schedule and program conditions.' },
+          ],
+        },
+        {
+          type: 'list',
+          title: 'Eligibility criteria',
+          items: [
+            'Applicant must be a resident of Kerala.',
+            "Must have completed a bachelor's degree from a recognised university.",
+            'Must satisfy the applicable MCA admission eligibility requirements prescribed by the university.',
+            'Must have studied Mathematics at the qualifying level, wherever required under applicable admission regulations.',
+            'Must successfully complete the selection and enrolment process.',
+          ],
+        },
+        {
+          type: 'text',
+          title: 'Why is Kerala Finishing School offering this program?',
+          text: [
+            'Kerala has a large number of graduates aspiring to build careers in the IT and technology sectors. However, many graduates face challenges in accessing quality postgraduate education and gaining the practical technical experience expected by today\'s technology-driven industries.',
+            'Academic qualifications alone may not always provide the programming expertise, problem-solving abilities, project experience and professional skills required by employers.',
+            'Kerala Finishing School aims to bridge this gap by combining higher education with industry-oriented technical training and employability development.',
+          ],
+        },
+        {
+          type: 'list',
+          title: 'Key objectives',
+          items: [
+            "Enhance graduates' employability in the IT sector.",
+            'Reduce the immediate financial burden of postgraduate education.',
+            'Strengthen programming and software development skills.',
+            'Provide practical exposure to real-world IT projects.',
+            'Develop analytical thinking and problem-solving abilities.',
+            'Improve corporate communication and professional skills.',
+            'Prepare graduates for emerging technology and software industry opportunities.',
+          ],
+        },
+        {
+          type: 'list',
+          style: 'cards',
+          title: 'Program highlights',
+          items: [
+            'Two-Year MCA Program',
+            'Affiliated to a Government University',
+            'Approved by AICTE, New Delhi',
+            'Industry-oriented learning approach',
+            'Corporate internship opportunities',
+            'Practical software development and technical projects',
+            'Professional and employability training',
+            'IT industry exposure and career development support',
+            'Deferred tuition fee payment facility after placement',
+          ],
+        },
+        {
+          type: 'callout',
+          title: 'Your IT career should not wait because of financial constraints!',
+          text: 'Complete your MCA, strengthen your technical expertise, gain industry exposure and build a successful career in the technology sector. Special Pay After Placement facility for eligible graduates from Kerala.',
+        },
+      ],
+    },
+  },
   {
     slug: 'international-university-collaborative-program',
     title: 'International University Collaborative Program',
