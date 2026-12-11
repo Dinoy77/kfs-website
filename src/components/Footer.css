@@ -187,3 +187,7 @@
 
   /* room for the Call / WhatsApp bar */
 }
+
+.ft-about p {
+  text-align: justify;
+}

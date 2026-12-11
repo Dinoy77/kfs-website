@@ -10,7 +10,7 @@ export const site = {
 
   address: {
     line1: 'Reach Us Business Hub, KJ Square',
-    line2: 'TC 52/936, Kaimanam PO',
+    line2: 'TC 52/936, Kaimanam PO, Karamana',
     city: 'Thiruvananthapuram, Keralam 695040, India',
     mapUrl: 'https://www.google.com/maps/search/?api=1&query=Reach+Us+Business+Hub+KJ+Square+Kaimanam+Thiruvananthapuram+695040',
     mapEmbed:
