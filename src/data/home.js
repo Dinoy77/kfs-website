@@ -120,6 +120,31 @@ export const heroSlides = [
       ],
     },
   },
+
+    {
+    id: 'pharma-innovation',
+    theme: 'red',
+    tags: ['Pharma Innovation', 'For B.Sc. Graduates'],
+    caption: 'Pharma Innovation Program',
+    title: 'Turn your Science degree into an opportunity in Pharmaceutical Innovation.',
+    highlight: 'Go beyond your Science degree. Explore new career possibilities.',
+    text: 'A career-focused 2-year program designed for B.Sc. Science graduates who want to explore emerging opportunities in the pharmaceutical industry and develop industry-relevant knowledge and skills.',
+    points: ['Duration: 2 years', 'Mode of delivery: Online & Offline', 'Focus: Pharmaceutical innovation & industry-oriented learning'],
+    buttons: [
+      { label: 'Apply now', href: '/apply' },
+      { label: 'WhatsApp us', href: whatsappLink('Hi, I want to know about the Pharma Innovation Program') },
+    ],
+    note: 'Eligibility: B.Sc. Science graduates.',
+    visual: {
+      type: 'stats',
+      items: [
+        { big: 'B.Sc.', small: 'Science graduates' },
+        { big: '2 yrs', small: 'Program duration' },
+        { big: 'Hybrid', small: 'Online & Offline' },
+      ],
+    },
+  },
+
 ]
 
 // Section below the banner: B-Pharm Lateral Entry
