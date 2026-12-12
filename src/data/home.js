@@ -121,7 +121,7 @@ export const heroSlides = [
     },
   },
 
-    {
+  {
     id: 'pharma-innovation',
     theme: 'red',
     tags: ['Pharma Innovation', 'For B.Sc. Graduates'],
@@ -131,8 +131,8 @@ export const heroSlides = [
     text: 'A career-focused 2-year program designed for B.Sc. Science graduates who want to explore emerging opportunities in the pharmaceutical industry and develop industry-relevant knowledge and skills.',
     points: ['Duration: 2 years', 'Mode of delivery: Online & Offline', 'Focus: Pharmaceutical innovation & industry-oriented learning'],
     buttons: [
+      { label: 'View program', href: '/programs/pharma-innovation-program' },
       { label: 'Apply now', href: '/apply' },
-      { label: 'WhatsApp us', href: whatsappLink('Hi, I want to know about the Pharma Innovation Program') },
     ],
     note: 'Eligibility: B.Sc. Science graduates.',
     visual: {

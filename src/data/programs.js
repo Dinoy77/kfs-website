@@ -247,6 +247,93 @@ export const programs = [
       ],
     },
   },
+
+    {
+    slug: 'pharma-innovation-program',
+    title: 'Pharma Innovation Program',
+    summary: 'Transform your Science degree into a future in pharmaceutical innovation.',
+    page: {
+      tagline: 'Explore New Opportunities. Develop Industry-Relevant Skills. Shape Your Career in the Pharmaceutical Sector.',
+      headline: 'Transform Your Science Degree into a Future in Pharmaceutical Innovation.',
+      intro: [
+        'Kerala Finishing School, Trivandrum, introduces the Pharma Innovation Program, a specialised two-year programme designed for B.Sc. Science graduates who wish to explore new career opportunities in the pharmaceutical and healthcare industries.',
+        'Many science graduates complete their conventional degrees with good academic performance and strong potential but may not have access to the right industry exposure, specialised knowledge or career pathways.',
+        'This programme aims to bridge that gap by providing industry-oriented learning, practical exposure and opportunities to explore the evolving pharmaceutical sector.',
+      ],
+      sections: [
+        {
+          type: 'list',
+          style: 'cards',
+          title: 'Program at a glance',
+          items: [
+            'Duration: 2 Years',
+            'Mode of Delivery: Online & Offline',
+            'For B.Sc. Science graduates',
+          ],
+        },
+        {
+          type: 'list',
+          title: 'Eligibility',
+          items: [
+            'B.Sc. Chemistry',
+            'B.Sc. Botany',
+            'B.Sc. Zoology',
+            'B.Sc. Biochemistry',
+            'B.Sc. Microbiology',
+            'B.Sc. Genetics',
+            'B.Sc. Biotechnology',
+            'B.Sc. Forensic Science',
+            'B.Sc. Physics',
+            'B.Sc. Mathematics',
+          ],
+        },
+        {
+          type: 'list',
+          title: 'Why choose this program?',
+          items: [
+            'Explore emerging opportunities in the pharmaceutical industry.',
+            'Gain industry-oriented knowledge beyond conventional science education.',
+            'Develop practical and professional skills.',
+            'Understand pharmaceutical innovation and industry developments.',
+            'Expand your career possibilities through specialised learning.',
+          ],
+        },
+        {
+          type: 'text',
+          title: 'Who should choose this program?',
+          text: 'This program is specially designed for B.Sc. and M.Sc. graduates who are passionate about building a successful career but have not yet found the right opportunities to showcase their knowledge and potential.',
+        },
+        {
+          type: 'list',
+          title: 'This program is ideal for',
+          items: [
+            'B.Sc. and M.Sc. graduates seeking better career opportunities.',
+            'Students who have completed their conventional degree but are looking for industry-oriented career pathways.',
+            'Graduates with a strong academic foundation who wish to explore opportunities beyond traditional career options.',
+            'Individuals looking to transform their educational qualifications into practical skills and sustainable career growth.',
+            'Aspiring professionals interested in exploring the pharmaceutical and healthcare innovation sectors.',
+          ],
+        },
+        {
+          type: 'list',
+          style: 'cards',
+          title: 'Program highlights',
+          items: [
+            '100% placement guarantee',
+            'Business English training',
+            'Internship',
+            'Live projects',
+          ],
+        },
+        {
+          type: 'callout',
+          title: 'Your degree is just the beginning.',
+          text: 'Discover new possibilities, unlock your potential and build a rewarding future with the Pharma Innovation Program. Build knowledge and skills that can help you explore different career pathways in the pharmaceutical sector.',
+        },
+      ],
+    },
+  },
+
   {
     slug: 'international-university-collaborative-program',
     title: 'International University Collaborative Program',
